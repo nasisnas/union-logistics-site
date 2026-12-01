@@ -2,6 +2,11 @@
 // Comprehensive translations for the entire Union Logistics website
 
 const T = {
+  'Moving': 'ندفع',
+  'Global Trade': 'التجارة العالمية',
+  'Forward': 'إلى الأمام',
+  'Union Logistics – your global freight forwarding and supply chain partner since 2006, operating across the Middle East, North America, and Asia-Pacific.': 'يونيون لوجستكس – شريككم العالمي في الشحن وسلاسل الإمداد منذ 2006، نعمل عبر الشرق الأوسط وأمريكا الشمالية وآسيا والمحيط الهادئ.',
+
   'Privacy Policy': 'سياسة الخصوصية',
   'Global Footprint': 'الانتشار العالمي',
   'Global Directory': 'الدليل العالمي',
